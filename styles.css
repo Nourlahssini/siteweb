@@ -1,0 +1,202 @@
+/* La couleur principale du site. */
+html {
+--accent-color: #C8B3F6;
+}
+
+/* Toute la page */
+body{
+max-width: 800px;                                      
+margin: 0 auto;                                        
+padding: 1em;                                         
+font-family: system-ui, -apple-system, sans-serif;     
+line-height: 1.6;                                      
+background-color: #0d0e20;
+background-image: url("fond.jpg");
+background-size: cover;
+}
+
+/* Le Grand titre */
+h1 {
+text-align: center;
+color: var(--accent-color);
+font-family: "Lilita One", sans-serif;
+font-size: 80px;
+margin: 40px 0;
+}
+
+/* Le menu */
+nav ul { 
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+nav li {
+    display: inline;
+}
+
+nav a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0 1em;
+    border: 2px solid var(--accent-color);
+    opacity: 0.7;
+    border-top-left-radius: 0.5em;
+    border-top-right-radius: 0.5em;
+    display: inline-block;
+    vertical-align: bottom;
+    position: relative;
+    top: 2px;
+    }
+
+nav a.current,
+nav a:hover {
+    opacity: 1;
+    }
+
+nav a.current {
+    background-color: #2D1C7F;
+    border-bottom-color: #2D1C7F;
+    }
+  
+/* La grand carte au milieu */   
+main {
+    background-color: #2D1C7F;
+    color: #ffffff;
+    padding: 1.5em;
+    border: 2px solid var(--accent-color);
+    border-radius: 0.5em;
+    margin: 0 0 55px 0;
+    text-align: center;
+    }
+    
+main h2 {
+    margin: 0;
+    border-bottom: 2px dotted var(--accent-color);
+    }
+    
+main a { 
+     color: var(--accent-color);
+     }
+     
+footer p { 
+     text-align: center;
+     color: #B0A9E5;
+     font-size: 0.8em;
+     }
+     
+img {
+    display: block;
+    margin: auto;
+    }
+
+/* La page d'accueil */
+main.acceuil {
+    text-align: center;
+    padding: 3em 1em;
+    font-family: "Montserrat", sans-serif;
+}
+main.accueil h2 {
+    border-bottom: none;
+    font-size: 2em;
+    letter-spacing: 0.12em;
+    line-height: 1.5;
+    color: #9ec5ff;
+    text-shadow: 0 0 8px #9ec5ff, 0 0 20px rgba(158, 197, 255, 0.6);
+}
+
+.pret { 
+    color: #9ec5ff;
+    margin: 1.5em 0;
+}
+
+.bouton-accueil{
+    display: inline-block;
+    background-color: #0d0e20;
+    color: #9ec5ff;
+    border: 2px solid #9ec5ff;
+    border-radius: 20px;
+    padding: 0.5em 1.2em;
+    text-decoration: none;
+}
+.bouton-accueil:hover {
+    background-color: #7546E8;
+    color: #ffffff;
+}
+
+.centre {
+    text-align: centre;
+}
+
+.cv-image {
+    max-width: 100%;
+    border: 2px solid var(--accent-color);
+    border-radius: 0.5em;
+    margin: 1em auto;
+}
+
+.projets {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    background-color: #0d0e20;
+    border: 1px solid #7546E8;
+    border-radius: 1em;
+    padding: 1em;
+    margin-top: 1.5em;
+    text-align: left;
+}
+
+.projets img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    flex-shrink: 0;
+    border-radius: 0.5em;
+    margin: 0;
+}
+
+.projets h3 {
+    color: var(--accent-color);
+    margin: 0 0 0.3em;
+}
+
+.projets ul {
+    margin: 0;
+    padding-left: 1.2em;
+}
+
+.groupe {
+    background-color: #0d0e20;
+    border: 1px solid #7546E8;
+    border-radius: 1em;
+    padding: 1em;
+    margin-top: 1.5em;
+    text-align: left;
+}
+
+.groupe h3 {
+    color: var(--accent-color);
+    margin: 0 0 0.5em;
+}
+
+.lien {
+    display: inline-block;
+    background-color: #2D1C7F;
+    color: #9ec5ff;
+    border: 2px solid #9ec5ff;
+    border-radius: 999px;
+    padding: 0.3em 0.3em 0.3em 0;
+    margin: 0.3em 0.3em 0.3em 0;
+    text-decoration: none;
+}
+
+.lien:hover {
+    background-color: #7546E8;
+    color: #ffffff;
+}
+
+.groupe h3.suite {
+    margin-top: 1.2em;
+}
